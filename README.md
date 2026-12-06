@@ -126,6 +126,7 @@ This repository will be updated as I solve more problems.
 | [0009-palindrome-number](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0258-add-digits) |
@@ -154,6 +155,7 @@ This repository will be updated as I solve more problems.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -194,6 +196,7 @@ This repository will be updated as I solve more problems.
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/suryanshityagi008-blip/Leetcode/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
